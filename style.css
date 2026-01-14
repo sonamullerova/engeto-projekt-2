@@ -1,0 +1,316 @@
+/* =====================================================
+   GENERAL
+===================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: rgb(214, 28, 28);
+  --btn-hover: rgb(179, 25, 25);
+  --text-color: #fff;
+  --input-focus-bg: #242424;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background: black;
+}
+
+input,
+button,
+select {
+  font-family: inherit;
+}
+
+.btn {
+  font-size: 16px;
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  padding: 6px 10px;
+  cursor: pointer;
+  border: none;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: var(--btn-hover);
+}
+
+/* =====================================================
+   PAGE: Úvodní strana (index.html)
+===================================================== */
+
+/* HEADER */
+
+header {
+  position: fixed;
+  width: 100%;
+  height: 60px;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+}
+
+header img {
+  height: 32px;
+}
+
+/* HERO SECTION */
+
+.hero {
+  padding-top: 60px;
+  height: 100vh;
+  color: var(--text-color);
+  background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 0.75) 80%,
+      rgba(0, 0, 0, 0.5) 100%
+    ),
+    url("images/background.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  width: 90vw;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.price-note {
+  font-size: 20px;
+}
+
+.form-info {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.hero-form {
+  margin: 0 auto;
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  height: 40px;
+  max-width: 550px;
+}
+
+.hero-form input {
+  font-size: 14px;
+  color: white;
+  background-color: transparent;
+  outline: none;
+  padding: 10px;
+  border: 1px solid white;
+  flex-grow: 1;
+}
+
+.hero-form button:hover {
+  background-color: var(--btn-hover);
+}
+
+@media (min-width: 768px) {
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-text .price-note {
+    font-size: 24px;
+  }
+
+  .hero-text .form-info {
+    font-size: 18px;
+  }
+}
+
+/* MOVIES SECTION */
+
+.movies {
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.movies-images {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.movies-images img {
+  height: 350px;
+  transition: transform 0.3s ease;
+}
+
+.movies-images img:hover {
+  transform: scale(1.05);
+}
+
+@media (min-width: 768px) {
+  .movies-images {
+    flex-direction: row;
+  }
+}
+
+/* FOOTER */
+
+footer {
+  padding: 50px 15px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+footer .columns {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+footer .column a {
+  display: block;
+  margin-bottom: 8px;
+  color: rgb(135, 135, 135);
+}
+
+footer .column a:hover {
+  color: var(--primary-color);
+}
+
+@media (min-width: 768px) {
+  footer .columns {
+    flex-direction: row;
+    gap: 48px;
+  }
+}
+
+/* ICON */
+
+.scroll-icon {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  font-size: 40px;
+  color: var(--primary-color);
+}
+
+.icon-hide {
+  display: none;
+}
+
+/* =====================================================
+   PAGE: Registrace (registration.html)
+===================================================== */
+
+body.registration {
+  background: linear-gradient(rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.95)),
+    url(images/movies-bg.jpeg);
+  color: black;
+}
+
+.register-form {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.register-form input {
+  color: var(--text-color);
+  background-color: transparent;
+  outline: none;
+  width: 90vw;
+  max-width: 500px;
+  height: 50px;
+  padding: 10px;
+  border: 1px solid white;
+  font-size: 16px;
+}
+
+.register-form input:focus {
+  background-color: var(--input-focus-bg);
+}
+
+.btn-submit {
+  width: 90vw;
+  max-width: 500px;
+  font-size: 16px;
+}
+
+/* =====================================================
+   PAGE: Vyhledávání filmů (movies.html)
+===================================================== */
+
+.movies-header {
+  justify-content: center;
+}
+
+.movies-filter {
+  padding-top: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.movies-filter select {
+  padding: 8px;
+  background-color: black;
+  border: 1px solid var(--primary-color);
+  color: white;
+}
+
+.movies-result {
+  margin: 40px 0px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.movie-box {
+  transform: rotate(5deg);
+  transition: transform 0.3s ease;
+}
+
+.movie-box:hover {
+  transform: rotate(0deg);
+}
+
+.movie-box img {
+  height: 250px;
+  width: 180px;
+  object-fit: cover;
+}

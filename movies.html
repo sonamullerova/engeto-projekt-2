@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Vyhledávání filmů</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="movies-header">
+      <nav>
+        <a href="index.html" class="btn">Úvodní strana</a>
+      </nav>
+    </header>
+
+    <!-- Movies filter -->
+    <section class="movies-filter">
+      <select id="movies-select">
+        <option value="default" selected hidden>Vyberte možnost</option>
+        <option value="girl">Girl</option>
+        <option value="boy">Boy</option>
+        <option value="christmas">Christmas</option>
+        <option value="love">Love</option>
+        <option value="avengers">Avengers</option>
+        <option value="summer">Summer</option>
+      </select>
+    </section>
+
+    <!-- Movies results -->
+    <section class="movies-result"></section>
+
+    <script src="movies.js" defer></script>
+  </body>
+</html>

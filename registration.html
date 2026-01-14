@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Registrace</title>
+  </head>
+  <body class="registration">
+    <!-- Header -->
+    <header>
+      <img src="images/netflix-logo.png" alt="Netflix logo" />
+      <nav><a href="index.html" class="btn">Úvodní strana</a></nav>
+    </header>
+
+    <!-- Register form -->
+    <form class="register-form">
+      <input type="text" placeholder="Křestní jméno" id="firstName" required />
+      <input type="text" placeholder="Příjmení" id="secondName" required />
+      <input
+        type="email"
+        placeholder="Přihlašovací email"
+        id="email"
+        required
+      />
+      <input type="password" placeholder="Vaše heslo" id="password" required />
+      <input
+        type="password"
+        placeholder="Heslo znovu"
+        id="passwordRepeat"
+        required
+      />
+      <button type="submit" class="btn btn-submit">Odeslat</button>
+    </form>
+
+    <script src="registration.js" defer></script>
+  </body>
+</html>
